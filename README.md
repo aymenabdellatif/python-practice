@@ -1,1 +1,1 @@
-This is my first mini project to practice python in data analyst
+This is my first mini projects to practice python in data analyst
